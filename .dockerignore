@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/*.user
+**/TestResults/
+.git/
+.github/
+tests/
+infra/
+*.md
+Dockerfile
+.dockerignore
+.env
+appsettings.*.local.json
