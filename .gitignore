@@ -487,3 +487,7 @@ $RECYCLE.BIN/
 .env
 appsettings.*.local.json
 *.local.json
+
+# Test & code coverage outputs
+/[Tt]est[Rr]esults/
+/coveragereport/
